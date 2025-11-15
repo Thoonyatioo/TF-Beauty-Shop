@@ -1,0 +1,332 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --pink: #F48FB1;
+    --blue: #1E2E4F;
+    --purpink:#F3DDEF;
+    --pinkash:#E5D1E4;
+    --rose:#C43670;
+    --bg:radial-gradient(circle, #f2bdec, #edc0ee, #e8c4f0, #e4c7f1, #e0caf2);
+    --btn1:linear-gradient(to right top, #ee9ca7, #f2a8b2, #f5b5bc, #f8c1c7, #fbcdd2, #f0c9cd, #e6c6c9, #dbc2c4, #c1aeaf, #a79a9b, #8e8787, #767474);
+}
+body{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+    font-weight: 100;
+    cursor: pointer;
+}
+img{
+    object-position: center;
+    object-fit: cover;
+    display: block;
+}
+
+/* nav section */
+
+nav{
+    width: 100vw;
+    height: 80px;
+    position: sticky;
+}
+nav section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav .tag{
+    width: 500px;
+    padding-left:150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav .tag2{
+    margin-right: 13%;
+    display: flex;
+    flex-direction: column;
+}
+nav .tag2 span:nth-of-type(1){
+    font-size: 2.9rem;
+    padding-left: 10px;
+}
+nav .tag2 span:nth-of-type(2){
+    font-size: 1.2rem;
+    letter-spacing: 5px;
+}
+nav .tag3{
+    width: 300px;
+    padding-right: 150px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* intro section */
+
+.intro{
+    height: 100vh;
+    background-color:var(--pinkash) ;
+    display: flex;
+}
+.intro div:nth-of-type(1){
+    width: 700px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding-left: 130px;
+    padding-bottom: 160px;
+}
+.intro div:nth-of-type(2){
+    width: 600px;
+    height: 600px;
+    overflow: hidden;
+    padding-top: 150px;
+}
+.intro div p:nth-of-type(1){
+    font-size: 1.5rem;
+    color: var(--rose);
+    font-style: italic;
+}
+.intro div p:nth-of-type(2){
+    font-size: 1.3rem;
+    margin-left: -5px;
+    margin-top: 10px;
+    color: var(--blue);
+    font-weight: 400;
+}
+
+.intro div span:nth-of-type(1){
+    font-size: 3.5rem;
+    margin-top: 10px;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--blue);
+}
+.intro div span:nth-of-type(2){
+    width: 160px;
+    height: 50px;
+    background-color: var(--blue);
+    margin-left: -5px;
+    margin-top: 30px ;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 9px;
+}
+
+/* BestSeller */
+.bs{
+    width: 100vw;
+    height: 100vh;
+}
+.bs0{
+    width: 100vw;
+    height: 100px;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+.bs0 span:nth-of-type(1){
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--rose);
+}
+.bs0 span:nth-of-type(2){
+    border-bottom: 1px solid black;
+}
+.bs1{
+    margin-top: 30px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    overflow: hidden;
+}
+.bs1 img{
+    width: 270px;
+    height: 300px;
+}
+#heart{
+  transform: translate(230px,-280px);
+}
+.new{
+    width: 45px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 5px;
+    transform: translateY(-300px);
+    text-align: center;
+    line-height: 25px;
+}
+.bs2 i{
+   margin-top: 160px;
+   padding: 30px;
+}
+.price{
+    width: 100%;
+    height: 200px;
+    border-bottom: 2px solid grey;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    line-height: 30px;
+}
+.price span:nth-of-type(1){
+   font-weight: 400;
+}
+.price span:nth-of-type(2){
+    color: grey;
+}
+.price span:nth-of-type(3){
+    font-size: 1.3rem;
+    font-weight: 400;
+}
+.price span:nth-of-type(4){
+    margin-top: 20px;
+    font-size: 1.1rem;
+}
+/* Limited Edition Section */
+.limit{
+    width: 100vw;
+    height: 500px;
+    display: flex;
+}
+.limit img{
+    width: 50%;
+    height: 500px;
+    margin-left: 100px;
+}
+.limit div{
+    width: 50%;
+    height: 500px;
+    margin-right: 100px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: var(--purpink);
+}
+.limit div span:nth-of-type(1){
+    font-size: 1.2rem;
+    color: var(--rose);
+}
+.limit div span:nth-of-type(2){
+    font-size: 4rem;
+    font-weight: 500;
+    color: var(--rose);
+}
+.limit div span:nth-of-type(3){
+    width: 110px;
+    height: 40px;
+    background-image: var(--btn1);
+    margin-top: 30px;
+    line-height: 40px;
+    text-align: center;
+    font-weight: 300;
+    font-size: 1.1rem;
+
+    border-radius: 5px;
+}
+.limit div p{
+    text-align: center;
+    line-height: 30px;
+    color: grey;
+}
+
+/* shop section */
+.sc{
+    width: 100vw;
+    height: 100px;
+
+    margin-top: 30px;
+    padding-left: 150px;
+    line-height: 100px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--rose);
+}
+.shop1{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding-left: 100px;
+}
+.shop1 div{
+    width: 290px;
+    height: 300px;
+
+}
+.shop1 div img{
+    width: 100%;
+    height: 100%;
+}
+.sc1{
+    width: 290px;
+    height: 300px;
+    background-color: rgba(0,0,0,0.4);
+    transform: translateY(-300px);
+    text-align: center;
+    line-height: 320px;
+
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: whitesmoke;
+}
+/* footer section */
+.footer{
+    width: 100vw;
+    height: 250px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    background-image: var(--bg);
+    gap: 30px;
+}
+.f1 {
+    width: 350px;
+    height: 250px;
+
+    display: flex;
+    flex-direction: column;
+    padding-left: 80px;
+    margin-top:50px ;
+}
+.f1 span:nth-of-type(1){
+   font-weight: 500;
+   margin-bottom: 30px;
+}
+.f1 span:nth-of-type(2){
+   margin-bottom: 10px;
+   line-height: 20px;
+}
+.f2 {
+    width: 300px;
+    height: 200px;
+   
+    margin-top: -5px;
+    display: flex;
+    flex-direction: column;
+    padding-left: 100px;
+    line-height: 30px;
+}
+.f2 span:nth-of-type(1){
+   font-weight: 500;
+   margin-bottom: 20px;
+}
+.f3{
+    width: 100vw;
+    height: 80px;
+    background-image: var(--bg);
+    display: flex;
+    justify-content:center;
+    align-items: center;
+
+    padding-right: 80px;
+    gap: 30px;
+}
+
